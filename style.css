@@ -1,0 +1,135 @@
+/* Gayathiri K — Internship portfolio
+   Edit colours and spacing here to personalise the design. */
+:root {
+  --ink: #17243a;
+  --muted: #657187;
+  --blue: #4569e8;
+  --blue-dark: #3152c6;
+  --pale: #f4f6fb;
+  --line: #e5e9f1;
+  --dark: #111c31;
+  --white: #ffffff;
+  --radius: 18px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "DM Sans", sans-serif; color: var(--ink); background: var(--white); line-height: 1.7; }
+a { color: inherit; text-decoration: none; }
+.container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(229,233,241,.8); }
+.nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.brand { font: 800 25px "Manrope", sans-serif; letter-spacing: -1.5px; }
+.brand span { color: var(--blue); }
+.nav-links { display: flex; align-items: center; gap: 30px; color: #59657a; font-size: 13px; font-weight: 600; }
+.nav-links a:hover, .footer a:hover { color: var(--blue); }
+.nav-cta { border: 1px solid var(--line); padding: 10px 16px; border-radius: 8px; font-size: 12px; font-weight: 700; }
+.nav-cta span { color: var(--blue); margin-left: 5px; }
+.hero { min-height: 610px; padding-top: 110px; padding-bottom: 110px; display: grid; grid-template-columns: 1.35fr .75fr; align-items: center; gap: 70px; position: relative; overflow: hidden; }
+.hero-copy { position: relative; z-index: 1; }
+.eyebrow { color: var(--blue); font-size: 10px; letter-spacing: 2px; font-weight: 800; margin-bottom: 18px; }
+.status-dot { display: inline-block; width: 7px; height: 7px; background: #2dbb83; border-radius: 50%; margin: 0 8px 1px 0; box-shadow: 0 0 0 4px #e5f7ef; }
+h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.2; }
+.hero h1 { font-size: clamp(38px, 5vw, 60px); letter-spacing: -2.8px; font-weight: 800; max-width: 700px; }
+.hero h1 span, .section-title span { color: var(--blue); }
+.hero-description { max-width: 600px; margin-top: 24px; color: var(--muted); font-size: 15px; line-height: 1.9; }
+.hero-actions { display: flex; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+.button { display: inline-flex; align-items: center; gap: 12px; padding: 13px 19px; border-radius: 8px; font-size: 12px; font-weight: 700; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: white; background: var(--blue); box-shadow: 0 8px 20px rgba(69,105,232,.2); }
+.button-primary:hover { background: var(--blue-dark); }
+.button-secondary { border: 1px solid var(--line); background: white; }
+.hero-meta { display: flex; align-items: center; gap: 12px; margin-top: 42px; color: #778196; font-size: 11px; font-weight: 600; }
+.hero-meta i { width: 3px; height: 3px; border-radius: 50%; background: #aab3c2; }
+.intro-card { position: relative; z-index: 1; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 34px; box-shadow: 0 24px 65px rgba(31,48,82,.09); transform: rotate(1.5deg); }
+.avatar { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 22px; color: white; background: linear-gradient(135deg,#4569e8,#8b9df5); font: 800 25px "Manrope",sans-serif; margin-bottom: 32px; }
+.card-kicker, .card-bottom, .contact-label { color: #8993a5; font-size: 9px; letter-spacing: 1.5px; font-weight: 800; }
+.intro-card h2 { font-size: 27px; letter-spacing: -1px; margin: 10px 0; }
+.intro-card > p:not(.card-kicker) { color: var(--muted); font-size: 13px; }
+.card-line { height: 1px; background: var(--line); margin: 28px 0 18px; }
+.card-bottom { display: flex; justify-content: space-between; font-size: 8px; }
+.hero-orb { position: absolute; border-radius: 50%; pointer-events: none; }
+.orb-one { width: 260px; height: 260px; background: #eef1ff; right: -110px; top: 50px; }
+.orb-two { width: 90px; height: 90px; border: 1px solid #dce3ff; right: 34%; bottom: 35px; }
+.section { padding-top: 105px; padding-bottom: 105px; }
+.section-soft { background: var(--pale); }
+.two-column, .education-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 90px; }
+.section-title { font-size: clamp(32px,4vw,44px); letter-spacing: -1.8px; font-weight: 800; }
+.about-content p { color: var(--muted); font-size: 14px; margin-bottom: 15px; }
+.about-content .lead { color: var(--ink); font: 600 19px/1.65 "Manrope",sans-serif; letter-spacing: -.4px; }
+.quick-facts { display: flex; gap: 30px; margin-top: 32px; flex-wrap: wrap; }
+.quick-facts div { display: grid; gap: 2px; }
+.quick-facts strong { color: var(--blue); font: 800 21px "Manrope",sans-serif; }
+.quick-facts span { color: var(--muted); font-size: 10px; }
+.section-intro { max-width: 650px; color: var(--muted); font-size: 14px; margin-top: 15px; }
+.skills-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; margin-top: 38px; }
+.skill-card { border: 1px solid var(--line); border-radius: 13px; padding: 24px; transition: transform .2s, box-shadow .2s; }
+.skill-card:hover { transform: translateY(-4px); box-shadow: 0 15px 30px rgba(31,48,82,.07); }
+.skill-icon { width: 42px; height: 42px; display: grid; place-items: center; background: #edf1ff; color: var(--blue); border-radius: 10px; font: 800 13px "Manrope",sans-serif; margin-bottom: 18px; }
+.skill-card h3 { font-size: 15px; margin-bottom: 6px; }
+.skill-card p { color: var(--muted); font-size: 12px; }
+.section-dark { background: var(--dark); color: white; }
+.eyebrow-light { color: #9eafff; }
+.title-light { color: white; }
+.title-light span { color: #9eafff; }
+.intro-light { color: #aab5c8; }
+.project-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; margin-top: 38px; }
+.project-card { background: #1a2943; border: 1px solid #2a3a57; border-radius: 15px; overflow: hidden; }
+.project-number { padding: 18px 22px 0; color: #9eafff; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; }
+.project-visual { height: 170px; margin: 15px 18px 0; border-radius: 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; overflow: hidden; }
+.ambulance-visual { background: radial-gradient(circle at 50% 45%,#405d9b,#223a68 65%,#1b2c4b); }
+.analytics-visual { background: radial-gradient(circle at 50% 45%,#3f5d87,#263e63 65%,#1b2c4b); }
+.visual-symbol { font-size: 50px; color: #dce5ff; line-height: 1; }
+.visual-label { color: #d2dcf5; font-size: 9px; letter-spacing: 2px; font-weight: 700; }
+.mini-bars { height: 70px; display: flex; align-items: end; gap: 9px; }
+.mini-bars i { display: block; width: 17px; border-radius: 4px 4px 0 0; background: #a9bbff; }
+.mini-bars i:nth-child(1) { height: 28px; }.mini-bars i:nth-child(2) { height: 48px; }.mini-bars i:nth-child(3) { height: 38px; }.mini-bars i:nth-child(4) { height: 62px; }.mini-bars i:nth-child(5) { height: 52px; }
+.project-body { padding: 22px; }
+.project-body h3 { font-size: 17px; line-height: 1.45; }
+.project-body p { color: #b2bdd0; font-size: 12px; line-height: 1.8; margin-top: 10px; }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 17px 0; }
+.tags span { border: 1px solid #3b4b68; color: #c7d2eb; border-radius: 5px; padding: 4px 8px; font-size: 9px; }
+.project-link { color: #aebdff; font-size: 11px; font-weight: 700; }
+.project-link:hover { color: white; }
+.project-note { color: #9daac0; font-size: 11px; margin-top: 20px; }
+.timeline { margin-top: 38px; max-width: 780px; border-left: 1px solid #dce2ed; margin-left: 8px; }
+.timeline-item { display: grid; grid-template-columns: 18px 1fr; gap: 22px; padding: 0 0 34px; }
+.timeline-mark { width: 11px; height: 11px; border-radius: 50%; background: var(--blue); margin-left: -6px; margin-top: 5px; box-shadow: 0 0 0 5px #edf1ff; }
+.timeline-type { color: var(--blue); font-size: 9px; letter-spacing: 1.4px; font-weight: 800; margin-bottom: 7px; }
+.timeline-item h3, .education-card h3 { font-size: 18px; margin-bottom: 7px; }
+.timeline-item p:last-child, .education-card > p:not(.timeline-type) { color: var(--muted); font-size: 13px; }
+.education-card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 30px; }
+.education-meta { display: flex; gap: 22px; margin-top: 20px; color: var(--muted); font-size: 11px; }
+.edit-note { color: #8993a5; font-size: 10px; }
+.education-card .edit-note { margin-top: 20px; }
+.contact-section { padding-bottom: 115px; }
+.contact-panel { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; margin-top: 38px; }
+.contact-panel > div { border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 7px; }
+.contact-panel a { font-size: 12px; font-weight: 700; overflow-wrap: anywhere; }
+.contact-panel a:hover, .resume-line a { color: var(--blue); }
+.resume-line { margin-top: 28px; color: var(--muted); font-size: 12px; }
+.resume-line a { font-weight: 800; }
+.footer { border-top: 1px solid var(--line); padding: 22px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.footer p, .footer-inner > a:last-child { color: var(--muted); font-size: 11px; }
+
+@media (max-width: 760px) {
+  .container { width: min(100% - 36px, 600px); }
+  .nav { min-height: 66px; }
+  .nav-links { display: none; }
+  .hero { min-height: auto; padding-top: 75px; padding-bottom: 75px; grid-template-columns: 1fr; gap: 40px; }
+  .hero h1 { letter-spacing: -1.8px; }
+  .intro-card { max-width: 380px; transform: none; }
+  .orb-one { right: -170px; top: 10px; }
+  .section { padding-top: 75px; padding-bottom: 75px; }
+  .two-column, .education-layout { grid-template-columns: 1fr; gap: 28px; }
+  .skills-grid { grid-template-columns: repeat(2,1fr); }
+  .project-grid { grid-template-columns: 1fr; }
+  .contact-panel { grid-template-columns: 1fr; }
+  .footer-inner { flex-wrap: wrap; }
+}
+@media (max-width: 430px) {
+  .skills-grid { grid-template-columns: 1fr; }
+  .hero-meta { gap: 8px; font-size: 10px; }
+  .quick-facts { gap: 18px; }
+  .footer-inner p { order: 3; width: 100%; }
+}
